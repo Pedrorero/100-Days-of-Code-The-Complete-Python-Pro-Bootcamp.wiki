@@ -1,0 +1,17 @@
+Welcome to the 100-Days-of-Code-The-Complete-Python-Pro-Bootcamp wiki!
+- https://peps.python.org/pep-0008/
+- https://docs.python.org/3/library/json.html
+- https://www.w3schools.com/python/python_file_write.asp
+- https://tkdocs.com/tutorial/widgets.html#entry
+- https://tkdocs.com/tutorial/canvas.html
+- https://colorhunt.co/
+- https://tcl.tk/man/tcl8.6/TkCmd/entry.htm
+- https://docs.python.org/3/library/tkinter.html#the-packer
+- https://tcl.tk/man/tcl8.6/TkCmd/pack.htm#M4
+- https://pandas.pydata.org/docs/reference/frame.html
+- https://pandas.pydata.org/docs/user_guide/dsintro.html#dsintro
+- https://www.w3schools.com/python/ref_file_readlines.asp
+- https://www.w3schools.com/python/ref_string_replace.asp
+- https://www.w3schools.com/python/ref_string_strip.asp
+- https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
+- https://pythontutor.com/render.html#mode=edit
