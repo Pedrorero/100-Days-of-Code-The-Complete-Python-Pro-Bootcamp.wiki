@@ -15,3 +15,4 @@ Welcome to the 100-Days-of-Code-The-Complete-Python-Pro-Bootcamp wiki!
 - https://www.w3schools.com/python/ref_string_strip.asp
 - https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
 - https://pythontutor.com/render.html#mode=edit
+- https://docs.python.org/3/library/smtplib.html
